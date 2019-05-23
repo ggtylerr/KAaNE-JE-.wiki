@@ -15,6 +15,11 @@
 
 [Modloading: Simple Usage](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Modloading:-Simple-Usage)
 
+### How to help
+***
+
+
+
 ### Legal information
 ***
 
