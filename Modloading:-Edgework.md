@@ -1,0 +1,89 @@
+**This page is for mod creators looking to create custom modules.**
+
+This page describes how to get edgework from the settings menu.
+
+## Grabbing properties
+
+Settings are saved on config.properties in the root folder. This can be grabbed using a FileReader and property loading.
+
+```java
+File configFile = new File("config.properties");
+Properties properties = new Properties();
+try {
+    FileReader reader = new FileReader(configFile);
+    properties.load(reader);
+} catch (FileNotFoundException ex) {
+    ex.printStackTrace(System.out);
+} catch (IOException ex) {
+    ex.printStackTrace(System.out);
+}
+```
+
+## Reading properties
+
+After loading/getting the properties, you can get it by using `properties.getProperty("property");`
+
+```java
+String property = properties.getProperty("property");
+```
+
+## List of properties
+
+Here's a list of properties for ease of access.
+
+```
+/**
+ * Layout:
+ * property=default-value
+ */
+sn1=B // Serial Numbers
+sn2=B
+sn3=B
+sn4=0
+sn5=0
+sn6=0
+bob=0 // Indicators (0 = Non existant, 1 = Existant)
+car=0
+clr=0
+frk=0
+frq=0
+ind=0
+msa=0
+nsa=0
+sig=0
+snd=0
+trn=0
+bobLit=0 // Indicator is lit (0 = Unlit, 1 = Lit)
+carLit=0
+clrLit=0
+frkLit=0
+frqLit=0
+indLit=0
+msaLit=0
+nsaLit=0
+sigLit=0
+sndLit=0
+trnLit=0
+dvid=0 // Ports (0 = Non-existant, 1 = Existant)
+parallel=0
+ps2=0
+rj45=0
+serial=0
+stereoRCA=0
+dvidQuantity=0 // Port Quantity
+parallelQuantity=0
+ps2Quantity=0
+rj45Quantity=0
+serialQuantity=0
+stereoRCAQuantity=0
+batteriesAA=0 // Batteries
+batteriesD=0
+batteryHolders=0
+batteriesTotal=0
+modules=0 // # of modules
+plates=0 // # of port plates
+modPort=0 // # of mod ports
+modInd=0 // # of mod indicators
+displayModule=0 // Unused (originally intended to display the module, might re-add during gamma stage)
+owo=0 // What's this? (secret easter eggs)
+```
