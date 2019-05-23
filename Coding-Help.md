@@ -4,4 +4,4 @@ If you want to know how to code a module, follow the instructions given in "Cust
 
 If you want to send a .java file to be added on to KAaNE [JE], send it over to #code-contribute on [the official discord server.](https://discord.gg/SdaFUAm)
 
-If you want to be a permanent contributor, please contact a moderator or developer on the server.
+If you want to be an official contributor, please contact a moderator or developer on the server.
