@@ -18,7 +18,7 @@
 ### How to help
 ***
 
-
+[On the Wiki](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Wiki-Help)
 
 ### Legal information
 ***
