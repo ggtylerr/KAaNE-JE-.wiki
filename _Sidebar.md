@@ -5,6 +5,11 @@
 
 [Bomb Settings](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Bomb-Settings)
 
+### Vanilla Modules
+***
+
+[Wires](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Wires)
+
 ### Custom Mods
 ***
 
