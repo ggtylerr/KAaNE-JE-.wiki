@@ -1,4 +1,4 @@
-This software uses the MIT License and can be used for pretty much anything.
+This software uses the MIT License and the software can be used for pretty much anything.
 
 ***
 
