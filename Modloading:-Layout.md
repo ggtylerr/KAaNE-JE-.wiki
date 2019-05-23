@@ -105,5 +105,5 @@ Class {
 If you aren't comfortable using Swing, you can also use option dialogs. This is by all means non recommended since it can encourage a disjointed GUI, but it can be helpful for beginners.
 
 ```java
-String input = JOptionPane.showInputDialog(JFrame,"What is your name?", null);
+String input = JOptionPane.showInputDialog(JFrame,"Input Text Here!", null);
 ```
