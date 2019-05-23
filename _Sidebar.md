@@ -15,6 +15,8 @@
 
 [Modloading: Simple Usage](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Modloading:-Simple-Usage)
 
+[Modloading: Layout](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Modloading:-Layout)
+
 ### How to help
 ***
 
