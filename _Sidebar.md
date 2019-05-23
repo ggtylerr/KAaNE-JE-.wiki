@@ -19,3 +19,5 @@
 ***
 
 [Credits](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Credits)
+
+[Licensing](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Licensing)
