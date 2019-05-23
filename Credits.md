@@ -26,8 +26,8 @@ Lightshot is developed by Skillbrains and is used to create the screenshots for 
 
 postimages.org is developed by (???) and is used to host the screenshots for the wiki.
 
-Note from the author: I'd like to give a big thank you to Stack Overflow for most (if not all) of the help in making KAaNE [JE]. Most of the code was made possible thanks to the information there and I cannot thank them enough.
+_Note from the author: I'd like to give a big thank you to Stack Overflow for most (if not all) of the help in making KAaNE [JE]. Most of the code was made possible thanks to the information there and I cannot thank them enough._
 
-I'd also like to thank all the mod creators, especially Timwi, for all the wonderful modules made. You guys are the main reason why KTaNE is alive to this day.
+_I'd also like to thank all the mod creators, especially Timwi, for all the wonderful modules made. You guys are the main reason why KTaNE is alive to this day._
 
-And of course, thank you personally for reading through all this and using KAaNE [JE]. You are the primary reason why I've been working on this project for so long.
+_And of course, thank you personally for reading through all this and using KAaNE [JE]. You are the primary reason why I've been working on this project for so long._
