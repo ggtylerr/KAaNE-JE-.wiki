@@ -87,3 +87,5 @@ modInd=0 // # of mod indicators
 displayModule=0 // Unused (originally intended to display the module, might re-add during gamma stage)
 owo=0 // What's this? (secret easter eggs)
 ```
+
+Note: 2FA and other edgework mods or not included to make the settings look less clunky. It's encouraged to ask for these in the module itself as most of the time it's not necessarily needed for other modules.
