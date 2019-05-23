@@ -1,4 +1,4 @@
-To install, it should be as simple as opening the EXE file up. If your anti-virus software detects that the file is a virus, it's a false-positive. This is because EXE files need to be "signed" and, despite the best of my abilities, I can't figure out how to do that. If you would like to help, please feel free to contact me.
+To install, simply unpack the RAR file into a folder of your choice and launch the EXE file. If your anti-virus software detects that the file is a virus, it's a false-positive. This is because EXE files need to be "signed" and, despite the best of my abilities, I can't figure out how to do that. If you would like to help, please feel free to contact me.
 
 If the EXE is not launchable, you might have to install Java. This should not be necessary, as it is pre-bundled with it. If it pops up with some error message or something, please leave an error report and I'll see what I can do.
 
