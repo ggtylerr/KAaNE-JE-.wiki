@@ -17,6 +17,8 @@
 
 [Modloading: Layout](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Modloading:-Layout)
 
+[Modloading: Edgework](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Modloading:-Edgework)
+
 ### How to help
 ***
 
