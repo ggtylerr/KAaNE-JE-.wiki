@@ -20,6 +20,8 @@
 
 [On the Wiki](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Wiki-Help)
 
+[On coding](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Coding-Help)
+
 ### Legal information
 ***
 
