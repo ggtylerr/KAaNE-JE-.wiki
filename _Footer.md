@@ -1,0 +1,1 @@
+This wiki was made by Tyler Flowers (ggtylerr or Gaming Guy Tyler) and various other contributors for KAaNE [JE]. It uses the same license as the software (MIT)
