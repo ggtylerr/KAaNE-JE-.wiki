@@ -14,3 +14,8 @@
 ***
 
 [Modloading: Simple Usage](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Modloading:-Simple-Usage)
+
+### Legal information
+***
+
+[Credits](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Credits)
