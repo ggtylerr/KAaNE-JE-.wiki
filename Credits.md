@@ -6,7 +6,7 @@ Keep Talking and Nobody Explodes (KTaNE) is developed by Steel Crate Games.
 
 Steam (The platform used for KTaNE and mods) is developed by Valve Corporation.
 
-All the mods included in KAaNE [JE] is created by various mod programmers. Their individual crediting can be found on the code for the mod on KAaNE [JE], as well as on their wiki page.
+All the mods included in KAaNE [JE] is created by various mod programmers. Their individual crediting can be found on their wiki page.
 
 ktane.timwi.org is developed by Timwi and is used for the icons on KAaNE [JE], as well as most of the information used by the software.
 
