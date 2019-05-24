@@ -12,6 +12,8 @@
 
 [The Button](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/The-Button)
 
+[Keypads](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Keypads)
+
 ### Custom Mods
 ***
 
