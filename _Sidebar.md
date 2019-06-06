@@ -3,6 +3,8 @@
 
 [Installation and Proper Usage](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Installation-and-Proper-Use)
 
+[Building a release file](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Building-a-release-file)
+
 [Bomb Settings](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Bomb-Settings)
 
 ### Vanilla Modules
