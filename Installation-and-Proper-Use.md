@@ -17,5 +17,5 @@ _NOTE: This program has only been tested on Windows 10 and it might not work._
 
 ## Usage
 
-In order to properly use KAaNE, first you need to set the bomb settings before anything. This is essential because 
+In order to properly use KAaNE, first you need to [set the bomb settings](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Bomb-Settings/) before anything. This is essential because 
 most modules need what's called "edgework". After that, you can properly start to go on to whatever module you want to work on.
