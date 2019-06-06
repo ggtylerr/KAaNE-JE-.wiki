@@ -4,6 +4,12 @@ If you want to use the latest version, you can build a file yourself using an ID
 
 [Downloading prerequisites](#prerequisites)
 
+[How to build](#build)
+
+[How to convert to EXE](#exe)
+
+[How to launch](#launch)
+
 <a name="prequisites"/>
 
 ## Downloading prerequisites
@@ -21,6 +27,8 @@ NOTE: You do **not** need this if you're building in IntelliJ IDEA.
 ![An image showing how to download SwingX](https://i.postimg.cc/htQw0RSs/Screenshot-2.png)
 
 If you don't already have Java, you'll also need to download the JDK and JRE. The version used by KAaNE [JE] is version 1.8.0.
+
+<a name="build"/>
 
 ## How to build
 
@@ -148,6 +156,7 @@ WIP
     </p>
 </details>
 
+<a name="convert"/>
 
 ## How to convert to EXE
 
@@ -176,6 +185,8 @@ It should now look like the following:
 5. If you get a prompt to save a file, save it to wherever (This is your configuration file if you ever need it)
 
 6. If it says `Successfully created (path name)`, then you've done it correctly and you now have an EXE file. 
+
+<a name="launch"/>
 
 ## How to launch
 
