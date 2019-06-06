@@ -1,5 +1,11 @@
 If you want to use the latest version, you can build a file yourself using an IDE of your choice. These builds are not guaranteed to be bug-proof or complete, however.
 
+## Table of Contents
+
+[Downloading prerequisites](#prerequisites)
+
+<a name="prequisites"/>
+
 ## Downloading prerequisites
 
 Download the latest commit by going to [the home page of the github,](https://github.com/GamingGuyTyler/KAaNE-JE-) pressing the green button that says "Clone or download", and press "Download ZIP"
