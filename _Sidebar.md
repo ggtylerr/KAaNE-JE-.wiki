@@ -25,6 +25,8 @@
 
 [Modloading: Edgework](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Modloading:-Edgework)
 
+[Modloading: Compiling and Releasing](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Modloading:-Compiling-and-Releasing)
+
 ### How to help
 ***
 
