@@ -4,7 +4,7 @@ To open a mod, first launch "Custom Modloader" from the menu window.
 
 ![An image showing the location of the modloader on the main window.](https://i.postimg.cc/Ss61SMFZ/Screenshot-1.png)
 
-From there, press "OPEN" and select the .java file you want to open.
+From there, press "OPEN" and select the ~~.java file~~ .class file you want to open.
 
 ![An image showing how to select a file, using wires.java as an example.](https://i.postimg.cc/Jn80D9v1/Screenshot-3.png)
 
