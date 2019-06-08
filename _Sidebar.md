@@ -10,11 +10,14 @@
 ### Vanilla Modules
 ***
 
+<details>
+<summary>Click to show</summary>
 [Wires](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Wires)
 
 [The Button](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/The-Button)
 
 [Keypads](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Keypads)
+</details>
 
 ### Custom Mods
 ***
