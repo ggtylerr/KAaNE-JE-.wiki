@@ -20,6 +20,15 @@
 [Keypads](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Keypads)
 </details>
 
+### Modded Modules
+***
+
+<details>
+<summary>Click to show</summary>
+
+Currently, no mod pages are done. Come back later, or help make them.
+</details>
+
 ### Custom Mods
 ***
 
