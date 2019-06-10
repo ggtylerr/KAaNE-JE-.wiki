@@ -29,7 +29,7 @@ String property = properties.getProperty("property");
 
 ## List of properties
 
-Here's a list of properties for ease of access.
+Here's a list of properties for reference.
 
 ```
 /**
