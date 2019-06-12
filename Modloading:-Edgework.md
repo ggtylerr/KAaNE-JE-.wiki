@@ -89,3 +89,38 @@ owo=0 // What's this? (secret easter eggs)
 ```
 
 Note: 2FA and other edgework mods or not included to make the settings look less clunky. It's encouraged to ask for these in the module itself as most of the time it's not necessarily needed for other modules.
+
+<details>
+    <summary>If you're using the latest commit, click here!</summary>
+<p>
+The latest commit (which will either be v0.7.2 or v0.8) now includes more edgework variables to help module making.
+
+Here's a list of the new variables:
+```
+/**
+ * Layout:
+ * property=default-value
+ */
+snVowel=f // SN Has Vowel (T = True / F = False)
+snFirstDig=0 // SN's First Digit
+snLastDig=0 // SN's Last Digit
+bobUnlit=0 // Indicator is unlit (0 = No / 1 = Yes)
+carUnlit=0
+clrUnlit=0
+frkUnlit=0
+frqUnlit=0
+indUnlit=0
+msaUnlit=0
+nsaUnlit=0
+sigUnlit=0
+sndUnlit=0
+trnUnlit=0
+totalInds=0 // Total Indicators
+totalIndsPlusMods=0 // Total Indicators (+ Mods)
+totalIndsLit=0 // Total Lit Indicators
+totalIndsUnlit=0 // Total Unlit Indicators
+totalPorts=0 // Total Ports
+totalPortsPlusMods=0 // Total Ports (+ Mods)
+```
+</p>
+</details>
