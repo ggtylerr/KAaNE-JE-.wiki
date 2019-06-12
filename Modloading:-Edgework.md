@@ -91,7 +91,7 @@ owo=0 // What's this? (secret easter eggs)
 Note: 2FA and other edgework mods or not included to make the settings look less clunky. It's encouraged to ask for these in the module itself as most of the time it's not necessarily needed for other modules.
 
 <details>
-    <summary>If you're using the latest commit, click here!</summary>
+    <summary><b>If you're using the latest commit, click here!</b></summary>
 <p>
 The latest commit (which will either be v0.7.2 or v0.8) now includes more edgework variables to help module making.
 
