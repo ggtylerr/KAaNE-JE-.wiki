@@ -121,6 +121,7 @@ totalIndsLit=0 // Total Lit Indicators
 totalIndsUnlit=0 // Total Unlit Indicators
 totalPorts=0 // Total Ports
 totalPortsPlusMods=0 // Total Ports (+ Mods)
+totalPortTypes=0 // Total Port Types
 ```
 </p>
 </details>
