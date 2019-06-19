@@ -1,4 +1,4 @@
-> You might think that a button telling you to press it is pretty straightforward. That’s the kind of thinking that gets people exploded.
+> _Who would've known that pressing a button that says "DETONATE" could make a bomb explode?_
 
 **Needed Edgework: Batteries, Indicators, LIT/UNLIT status of Indicators**
 
