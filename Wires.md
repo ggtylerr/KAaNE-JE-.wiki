@@ -1,4 +1,4 @@
-> _Wires are the lifeblood of electronics! Wait, no, electricity is the lifeblood. Wires are more like the arteries. The veins? No matter…_
+> _I'm pretty sure those wires are just for show. Until you cut the wrong one, of course._
 
 **Needed Edgework: Serial Number**
 
