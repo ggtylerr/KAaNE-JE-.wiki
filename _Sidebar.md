@@ -18,6 +18,8 @@
 [The Button](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/The-Button)
 
 [Keypads](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Keypads)
+
+[Simon Says](https://github.com/GamingGuyTyler/KAaNE-JE-/wiki/Simon-Says)
 </details>
 
 ### Modded Modules
