@@ -1,4 +1,4 @@
-> I'm not sure what these symbols are, but I suspect they have something to do with occult.
+> _I'll be honest, I don't even know what half of these symbols are. Are they roman? Egyptian? Greek? Who knows…_
 
 **Needed Edgework: None**
 
